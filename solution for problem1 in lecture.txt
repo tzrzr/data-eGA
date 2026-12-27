@@ -1,0 +1,26 @@
+from cs1robots import *
+create_world()
+h = Robot(orientation="N")
+h.set_trace("Blue")
+h.set_pause(0.05)
+
+def tr():
+    for i in range(3):
+        h.turn_left()
+
+def move9():
+    for i in range(9):
+        h.move()
+
+def loop1():
+    move9()
+    tr()
+    h.move()
+    tr()
+    move9()
+for i in range(5):    
+    loop1()
+    h.turn_left()
+    if h.front_is_clear():
+        h.move()
+    h.turn_left()

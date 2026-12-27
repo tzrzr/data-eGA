@@ -1,0 +1,36 @@
+from cs1robots import *
+load_world("C://Users/chro/Desktop/worlds/hurdles3.wld")
+h = Robot(orientation="N")
+h.set_trace("Blue")
+h.set_pause(0.01)
+
+def tr():
+    for i in range(3):
+        h.turn_left()
+def jump1():
+    h.move()
+    tr()
+    h.move()
+    tr()
+    h.move()
+    for i in range(2):
+        h.turn_left()
+def pb():
+    if h.on_beeper:
+        h.pick_beeper()
+
+def jp():
+    for i in range(2):
+        jump1()
+jp()
+def jump2():
+    tr()
+    h.move()
+    h.turn_left()
+jump2()
+for i in range(3):
+    jump1()
+
+jump2()
+jp()
+pb()

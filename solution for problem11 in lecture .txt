@@ -1,0 +1,46 @@
+from cs1robots import *
+load_world("C:\Users\chro\Desktop\worlds\hurdles4.wld")
+h=Robot(beepers=1, orientation="N")
+h.set_trace("Green")
+h.set_pause(0.1)
+
+def tr():
+    for i in range(3):
+        h.turn_left()
+
+def t1():
+    h.move()
+    tr()
+    h.move()
+    tr()
+    h.move()
+    for i in range(2):
+        tr()
+t1()
+for i in range(2):
+    h.move()
+tr()
+h.move()
+tr()
+for i in range(2):
+    h.move()
+h.turn_left()
+h.move()
+h.turn_left()
+t1()
+for i in range(3):
+    h.move()
+tr()
+h.move()
+tr()
+for i in range(3):
+    h.move()
+for i in range(2):
+    h.turn_left()
+t1()
+tr()
+h.move()
+h.turn_left()
+for i in range(2):
+    t1()
+h.pick_beeper()

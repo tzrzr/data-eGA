@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pkg-info overwrite-permissions="true" relocatable="false" identifier="com.microsoft.package.Microsoft_Excel.app" postinstall-action="none" version="16.74.23061100" format-version="2" generator-version="InstallCmds-830 (22E261)" install-location="/Applications" auth="root">
+    <payload numberOfFiles="38080" installKBytes="2050394"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SetswanaSpeller.proofingtool" id="com.microsoft.speller.setswana" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Oimg.framework" id="com.microsoft.Oimg" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/ArabicThesaurus.proofingtool" id="com.microsoft.thesaurus.arabic" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CatalanHyphenator.proofingtool" id="com.microsoft.hyphenator.catalan" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SpanishHyphenator.proofingtool" id="com.microsoft.hyphenator.spanish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/KiswahiliSpeller.proofingtool" id="com.microsoft.speller.kiswahili" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/DanishSpeller.proofingtool" id="com.microsoft.speller.danish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/HungarianSpeller.proofingtool" id="com.microsoft.speller.hungarian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/RomanianSpeller.proofingtool" id="com.microsoft.speller.romanian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/FrenchHyphenator.proofingtool" id="com.microsoft.hyphenator.french" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle id="com.microsoft.office.ouiofficespace.bundle" path="./Microsoft Excel.app/Contents/Frameworks/mso99.framework/Versions/A/Resources/OUIOfficeSpaceBundle.bundle"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/SmartArt.framework" id="com.microsoft.igx" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/WLMGraphicsDevice.framework" id="com.microsoft.wlmgdi" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/NorwegianNynorskHyphenator.proofingtool" id="com.microsoft.hyphenator.norwegian.nynorsk" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CssSpanishSpeller.proofingtool" id="com.microsoft.contextualspeller.spanish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GalicianSpeller.proofingtool" id="com.microsoft.speller.galician" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/DutchHyphenator.proofingtool" id="com.microsoft.hyphenator.dutch" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/EnglishWordForms.lexicon" id="com.microsoft.wordforms.lexicon.english" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CssGermanSpeller.proofingtool" id="com.microsoft.contextualspeller.german" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SesothoSaLeboaSpeller.proofingtool" id="com.microsoft.speller.sesothosaleboa" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/FinnishHyphenator.proofingtool" id="com.microsoft.hyphenator.finnish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CatalanThesaurus.proofingtool" id="com.microsoft.thesaurus.catalan" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OfficeAddressBook.framework" id="com.microsoft.msoab" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/FluentUI.framework" id="com.microsoft.FluentUI" CFBundleShortVersionString="0.14.2" CFBundleVersion="0.14.2"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SerbianCyrillicSpeller.proofingtool" id="com.microsoft.speller.serbian.cyrillic" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftCredui.framework" id="com.microsoft.credui" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/NorwegianBokmaalSpeller.proofingtool" id="com.microsoft.speller.norwegian.bokmaal" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftWebServices.framework" id="com.microsoft.webservices" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Forms.framework" id="com.microsoft.forms" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/IsiXhosaSpeller.proofingtool" id="com.microsoft.speller.isixhosa" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GermanSpeller.proofingtool" id="com.microsoft.speller.german" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CssEnglishSpeller.proofingtool" id="com.microsoft.contextualspeller.english" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/IberianPortugueseHyphenator.proofingtool" id="com.microsoft.hyphenator.portuguese.portugal" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Visual Basic for Applications.framework" id="com.microsoft.visualbasic" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/FluentUI.framework/Versions/A/Resources/FluentUIResources-macos.bundle" id="com.microsoft.FluentUIResources-macos" CFBundleShortVersionString="1.0" CFBundleVersion="1"/>
+    <bundle path="./Microsoft Excel.app/Contents/Resources/ExcelModels.bundle" id="com.microsoft.ExcelModels" CFBundleShortVersionString="1.0.0" CFBundleVersion="1.0.0"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Hlink.framework" id="com.microsoft.Hlink" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GermanHyphenator.proofingtool" id="com.microsoft.hyphenator.german" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/TurkishSpeller.proofingtool" id="com.microsoft.speller.turkish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftRichEdit.framework" id="com.microsoft.richedit" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Chart.framework" id="com.microsoft.chart" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle id="com.microsoft.urlmon.bundle" path="./Microsoft Excel.app/Contents/Resources/Urlmon.bundle"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mbukernel.framework" id="com.microsoft.mbukernel" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mbulocale.framework" id="com.microsoft.mbulocale" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/KazakhSpeller.proofingtool" id="com.microsoft.speller.kazakh" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/IberianPortugueseSpeller.proofingtool" id="com.microsoft.speller.portuguese.portugal" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mso99.framework/Versions/A/Resources/mso_intl.bundle" id="com.microsoft.Office.mso-intl" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/UkrainianSpeller.proofingtool" id="com.microsoft.speller.ukrainian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/osfstorage2.framework" id="com.microsoft.osfstorage2" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftProofing.framework" id="com.microsoft.proofing" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/ItalianHyphenator.proofingtool" id="com.microsoft.hyphenator.italian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SwedishThesaurus.proofingtool" id="com.microsoft.thesaurus.swedish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/rpcrt4.framework" id="com.microsoft.rpcrt4" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GenericThesaurus8.proofingtool" id="com.microsoft.GENERICPTBUNDLEIDENTIFIER" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SpanishThesaurus.proofingtool" id="com.microsoft.thesaurus.spanish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/ProofingUI.framework" id="com.microsoft.ProofingUI" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/IsiZuluSpeller.proofingtool" id="com.microsoft.speller.isizulu" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/FinnishSpeller.proofingtool" id="com.microsoft.speller.finnish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/DutchThesaurus.proofingtool" id="com.microsoft.thesaurus.dutch" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app" id="com.microsoft.Excel" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/IndonesianSpeller.proofingtool" id="com.microsoft.speller.indonesian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/RussianHyphenator.proofingtool" id="com.microsoft.hyphenator.russian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Gfx.framework" id="com.microsoft.gfx" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/molc.framework" id="com.microsoft.molc.framework" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CzechSpeller.proofingtool" id="com.microsoft.speller.czech" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GenericThesaurus7.proofingtool" id="com.microsoft.GENERICPTBUNDLEIDENTIFIER" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/TurkishHyphenator.proofingtool" id="com.microsoft.hyphenator.turkish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/merp.framework" id="com.microsoft.merp" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Resources/ExperimentUI.bundle" id="com.microsoft.ExperimentUI" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/LithuanianSpeller.proofingtool" id="com.microsoft.speller.lithuanian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/FarsiSpeller.proofingtool" id="com.microsoft.speller.farsi" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Microsoft.Mashup.Container.app" id="com.microsoft.Microsoft-Mashup-Container" CFBundleShortVersionString="2.118.1" CFBundleVersion="2.118.1"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CatalanSpeller.proofingtool" id="com.microsoft.speller.catalan" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/ItalianThesaurus.proofingtool" id="com.microsoft.thesaurus.italian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GreekSpeller.proofingtool" id="com.microsoft.speller.greek" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/AfrikaansSpeller.proofingtool" id="com.microsoft.speller.afrikaans" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Uniscribe.framework" id="com.microsoft.uniscribe" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftIvy.framework" id="com.microsoft.ivy" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/BrazilianPortugueseSpeller.proofingtool" id="com.microsoft.speller.portuguese.brazil" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/NorwegianNynorskSpeller.proofingtool" id="com.microsoft.speller.norwegian.nynorsk" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/msospectre.framework" id="com.microsoft.msospectre" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/WLMKernel.framework" id="com.microsoft.wlmkernel" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Xmllite.framework" id="com.microsoft.xmllite" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MetEx.framework" id="com.microsoft.metex" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GermanThesaurus.proofingtool" id="com.microsoft.thesaurus.german" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftPTLS7.framework" id="com.microsoft.msls3" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GenericCssSpeller.proofingtool" id="com.microsoft.GENERICPTBUNDLEIDENTIFIER" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SwedishSpeller.proofingtool" id="com.microsoft.speller.swedish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/BasqueSpeller.proofingtool" id="com.microsoft.speller.basque" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/dwrite10.framework" id="com.microsoft.dwrite" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SwedishHyphenator.proofingtool" id="com.microsoft.hyphenator.swedish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/DanishThesaurus.proofingtool" id="com.microsoft.thesaurus.danish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/XPG.framework" id="com.microsoft.XPG" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/WinCrypto.framework" id="com.microsoft.frameworks.wincrypto" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/NorwegianNynorskThesaurus.proofingtool" id="com.microsoft.thesaurus.norwegian.nynorsk" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftCloudServices.framework" id="com.microsoft.mbuCloudServices" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CssFrenchSpeller.proofingtool" id="com.microsoft.contextualspeller.french" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/ItalianSpeller.proofingtool" id="com.microsoft.speller.italian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/TamilSpeller.proofingtool" id="com.microsoft.speller.tamil" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OLEAutomation.framework" id="com.microsoft.oleautomation" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle id="com.microsoft.setupui.bundle" path="./Microsoft Excel.app/Contents/Resources/setupui_bundle.bundle"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mbuinstrument.framework" id="com.microsoft.mbuinstrument" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/ai.framework" id="com.microsoft.ai" CFBundleShortVersionString="0.12.2" CFBundleVersion="0.12.2"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OPF.framework" id="com.microsoft.outlook.capi.framework" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/PolishHyphenator.proofingtool" id="com.microsoft.hyphenator.polish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/MarathiSpeller.proofingtool" id="com.microsoft.speller.marathi" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MSXML.framework" id="com.microsoft.msxml" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/MacedonianSpeller.proofingtool" id="com.microsoft.speller.macedonian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/HebrewThesaurus.proofingtool" id="com.microsoft.thesaurus.hebrew" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/osf.framework" id="com.microsoft.osf" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/BosnianSpeller.proofingtool" id="com.microsoft.speller.bosnian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GujaratiSpeller.proofingtool" id="com.microsoft.speller.gujarati" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/ArabicSpeller.proofingtool" id="com.microsoft.speller.arabic" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OutlookCore.framework" id="com.microsoft.outlook.core.framework" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mso30.framework" id="com.microsoft.mso30" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CzechHyphenator.proofingtool" id="com.microsoft.hyphenator.czech" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CzechThesaurus.proofingtool" id="com.microsoft.thesaurus.czech" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mso99.framework" id="com.microsoft.mso99" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle id="com.microsoft.ADAL" CFBundleShortVersionString="4.0.6" path="./Microsoft Excel.app/Contents/Frameworks/ADAL4.framework"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/BulgarianSpeller.proofingtool" id="com.microsoft.speller.bulgarian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/EstonianSpeller.proofingtool" id="com.microsoft.speller.estonian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftFBA.framework" id="com.microsoft.fba" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/FinnishThesaurus.proofingtool" id="com.microsoft.thesaurus.finnish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Microsoft Error Reporting.app" id="com.microsoft.errorreporting" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/IberianPortugueseThesaurus.proofingtool" id="com.microsoft.thesaurus.portuguese.portugal" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OutlookRightsFramework.framework" id="com.microsoft.outlookrightsframework" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/NorwegianBokmaalThesaurus.proofingtool" id="com.microsoft.thesaurus.norwegian.bokmaal" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/KoreanSpeller.proofingtool" id="com.microsoft.speller.korean" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/COMBase.framework" id="com.microsoft.COMBase" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/PolishSpeller.proofingtool" id="com.microsoft.speller.polish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle id="com.microsoft.DocsUI" path="./Microsoft Excel.app/Contents/Resources/DocsUIBundle_Mac.bundle"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/BrazilianPortugueseHyphenator.proofingtool" id="com.microsoft.hyphenator.portuguese.brazil" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/ThaiSpeller.proofingtool" id="com.microsoft.speller.thai" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MsoCF.framework" id="com.microsoft.msocf" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/GenericSpeller.proofingtool" id="com.microsoft.GENERICPTBUNDLEIDENTIFIER" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OfficeArt.framework" id="com.microsoft.officeart" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/CocoaUI.framework" id="com.microsoft.CocoaUI" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/PolishThesaurus.proofingtool" id="com.microsoft.thesaurus.polish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/LatvianSpeller.proofingtool" id="com.microsoft.speller.latvian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/EnglishThesaurus.proofingtool" id="com.microsoft.thesaurus.english" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OutlookFoundation.framework" id="com.microsoft.OutlookFoundation.framework" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/LanguageIdentification.proofingtool" id="com.microsoft.languageidentification" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/HebrewSpeller.proofingtool" id="com.microsoft.speller.hebrew" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/TurkishThesaurus.proofingtool" id="com.microsoft.thesaurus.turkish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/KannadaSpeller.proofingtool" id="com.microsoft.speller.kannada" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mso40ui.framework" id="com.microsoft.mso40ui" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/EnglishSpeller.proofingtool" id="com.microsoft.speller.english" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SlovakSpeller.proofingtool" id="com.microsoft.speller.slovak" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SerbianLatinSpeller.proofingtool" id="com.microsoft.speller.serbian.latin" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftPTLS.framework" id="com.microsoft.msls3" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/FrenchSpeller.proofingtool" id="com.microsoft.speller.french" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/BrazilianPortugueseThesaurus.proofingtool" id="com.microsoft.thesaurus.portuguese.brazil" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OLE.framework" id="com.microsoft.ole" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/DanishHyphenator.proofingtool" id="com.microsoft.hyphenator.danish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MSRightsManagement.framework" id="com.microsoft.protection.rightsmanagement-mac" CFBundleShortVersionString="4.2.26" CFBundleVersion="4.2.26.211104"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/OcsClient.framework" id="com.microsoft.ocsclient" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/Netlib.framework" id="com.microsoft.netlib" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle id="com.microsoft.office.ouiwhatsnew.bundle" path="./Microsoft Excel.app/Contents/Resources/OUIWhatsNewBundle_mac.bundle"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftFontLibrary.framework" id="com.microsoft.mbufont" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/MicrosoftCSI.framework" id="com.microsoft.csi" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/mso20.framework" id="com.microsoft.mso20" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle id="com.microsoft.officeprefsui.bundle" path="./Microsoft Excel.app/Contents/Resources/OfficePrefsUI.bundle"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/EnglishHyphenator.proofingtool" id="com.microsoft.hyphenator.english" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/DutchSpeller.proofingtool" id="com.microsoft.speller.dutch" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/SpanishSpeller.proofingtool" id="com.microsoft.speller.spanish" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/SAExt.framework" id="com.microsoft.SAExt" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/ATP.framework" id="com.microsoft.excel.addin.atp" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/FrenchThesaurus.proofingtool" id="com.microsoft.thesaurus.french" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/JapaneseProofing.proofingtool" id="com.microsoft.proofing.japanese" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/NorwegianBokmaalHyphenator.proofingtool" id="com.microsoft.hyphenator.norwegian.bokmaal" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/CroatianSpeller.proofingtool" id="com.microsoft.speller.croatian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/Frameworks/WLMUser.framework" id="com.microsoft.wlmuser" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/RussianSpeller.proofingtool" id="com.microsoft.speller.russian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/MalaySpeller.proofingtool" id="com.microsoft.speller.malay" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle path="./Microsoft Excel.app/Contents/SharedSupport/Proofing Tools/RussianThesaurus.proofingtool" id="com.microsoft.thesaurus.russian" CFBundleShortVersionString="16.74" CFBundleVersion="16.74.23061100"/>
+    <bundle-version>
+        <bundle id="com.microsoft.Excel"/>
+    </bundle-version>
+    <upgrade-bundle>
+        <bundle id="com.microsoft.Excel"/>
+    </upgrade-bundle>
+    <update-bundle/>
+    <atomic-update-bundle/>
+    <strict-identifier>
+        <bundle id="com.microsoft.Excel"/>
+        <bundle id="com.microsoft.Microsoft-Mashup-Container"/>
+        <bundle id="com.microsoft.errorreporting"/>
+    </strict-identifier>
+    <relocate/>
+    <scripts>
+        <preinstall file="./preinstall"/>
+        <postinstall file="./postinstall"/>
+    </scripts>
+</pkg-info>

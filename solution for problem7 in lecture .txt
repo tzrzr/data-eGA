@@ -1,0 +1,39 @@
+from cs1robots import *
+load_world("C:\Users\chro\Desktop\worlds\harvest3.wld")
+h=Robot(avenue = 2 , street = 6)
+h.set_trace("Green")
+h.set_pause(0.1)
+
+#turn_right
+def tr():
+    for i in range(3):
+        h.turn_left()
+#def of 1st_loop        
+def test():
+    for i in range(5):
+        h.move()
+        while h.on_beeper():
+            h.pick_beeper()
+    tr()
+    
+    if h.front_is_clear():
+        h.move()
+        while h.on_beeper():
+            h.pick_beeper()
+        tr()
+#def of second_loop        
+def test2():
+    for i in range(5):
+        h.move()
+        while h.on_beeper():
+            h.pick_beeper()
+    h.turn_left()
+    if h.front_is_clear():
+        h.move()
+        h.pick_beeper()
+        h.turn_left()
+#call
+for i in range(3):
+    test()
+    test2()
+

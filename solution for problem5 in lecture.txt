@@ -1,0 +1,22 @@
+from cs1robots import *
+load_world('C:\\Users\\chro\\Desktop\\worlds\\hurdles2.wld')
+h=Robot()
+h.set_trace("Green")
+h.set_pause(0.1)
+def tr():
+    for i in range (3):
+     h.turn_left()
+def s():
+    h.move()
+    h.turn_left()
+    h.move()
+    tr()
+    h.move()
+    tr()
+    h.move()
+    h.turn_left()
+for i in range(3):
+    s()
+h.pick_beeper()
+s()
+h.move()

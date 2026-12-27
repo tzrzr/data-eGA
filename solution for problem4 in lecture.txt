@@ -1,0 +1,43 @@
+from cs1robots import *
+load_world("worlds/harvest1.wld")
+h = Robot()
+h.set_trace("Green")
+h.set_pause(0.05)
+
+def pick():
+    while h.on_beeper():
+        h.pick_beeper()
+def turn_right():
+    for i in range(3):
+        h.turn_left()
+def pickandrun():        
+    for i in range(5):
+        h.move()
+        pick()
+def m1p():
+    h.move()
+    pick()
+def left_loop():
+    h.turn_left()
+    pickandrun()
+    turn_right()
+    m1p()
+def right():
+    turn_right()
+    pickandrun()
+    h.turn_left()
+    m1p()
+    
+m1p()
+pickandrun()
+h.turn_left()
+m1p()
+left_loop()
+right()
+left_loop()
+right()
+h.turn_left()
+pickandrun()
+
+
+    
