@@ -1,6 +1,6 @@
 # Jackson Renatus Balyagati
 
-**Data and statistical analysis | Bachelor of Science in Mathematics and Statistics — Second Class (GPA: 3.3)**
+**Data and statistical analysis | Bachelor of Science in Mathematics and Statistics — Second Class**
 
 - [View CV](./index.html)
 - [Download PDF CV](./assets/Jackson_Renatus_Balyagati_CV.pdf)
